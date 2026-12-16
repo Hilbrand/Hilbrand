@@ -10,7 +10,14 @@ Mijn recente open source projecten zijn:
 
 Een interactieve grafiek die inzicht geeft in salaris, inkomstenbelasting en toeslagen, en wat het effect (marginale druk) is van een salarisverhoging.
 De interactive grafiek is te zien op: https://hilbrand.github.io/ib/.
-De broncode is beschikbaar op: https://github.com/Hilbrand/ib-broncode
+De broncode is beschikbaar op: https://github.com/Hilbrand/ib
+
+### Stemlokaaltoegankelijkheid
+
+Een dashboard voor inzicht in de toegankelijkheden van stemlokalen per gemeente, landelijke en op de kaart, met extra filter mogelijkheden.
+Dit dashboard gebruikt de gegevens van de website https://WaarIsMijnStemlokaal.nl.
+De webpagina is beschikbaar op: https://hilbrand.github.io/slt 
+De broncode is beschikbaar op: https://www.github.com/hilbrand/slt
 
 ### Verkiezingsuitslagen analyseren en tonen
 
@@ -19,10 +26,3 @@ Daarmee heb ik een interactive kaart gemaakt waarop de uitslagen getoond worden:
 Mijn open source projecten die ik daarvoor gebruikt heb:
 - https://gitlab.com/nl-h72/eml-hulpmiddelen: Een Java bibliotheek om EML bestanden mee in te lezen.
 - https://gitlab.com/nl-h72/eml-sql: Een Java applicatie die de gegevens van EML bestanden in een database zet.
-
-### Stemlokaaltoegankelijkheid
-
-Een dashboard voor inzicht in de toegankelijkheden van stemlokalen per gemeente, landelijke en op de kaart, met extra filter mogelijkheden.
-Dit dashboard gebruikt de gegevens van de website https://WaarIsMijnStemlokaal.nl.
-De webpagina is beschikbaar op: https://hilbrand.github.io/slt 
-De broncode is beschikbaar op: https://www.github.com/hilbrand/slt
